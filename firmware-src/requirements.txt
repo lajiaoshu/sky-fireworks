@@ -1,0 +1,3 @@
+# Only needed if you want to regenerate preview/static_preview.png locally.
+# The browser preview (preview/index.html) needs no Python packages.
+Pillow>=10.0

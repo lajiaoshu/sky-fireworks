@@ -1,0 +1,16 @@
+# Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编译与临时产物
+*.o
+*.elf
+*.map
+build/
+tmp/
+*.log
+
+# 研究中间文件（不随仓库发布）
+_research/
+.workbuddy/
